@@ -1,0 +1,7 @@
+﻿opencv-python
+deepface
+streamlit
+numpy
+pandas
+pillow
+tf-keras
