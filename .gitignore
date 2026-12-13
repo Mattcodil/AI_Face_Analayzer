@@ -1,4 +1,4 @@
-﻿.venv/
+.venv/
 __pycache__/
 *.pyc
 .env
@@ -9,3 +9,5 @@ data/output/*
 models/*
 !models/README.md
 .streamlit/secrets.toml
+.pytest_cache/
+venv/
